@@ -1,0 +1,52 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Shutdown Scheduler",
+  "version": "0.1.0",
+  "identifier": "com.pc.windows-simple-toolkit",
+  "build": {
+    "beforeDevCommand": "bun run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "bun run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Shutdown Scheduler",
+        "width": 480,
+        "height": 510,
+        "resizable": false,
+        "center": true
+      },
+      {
+        "label": "overlay",
+        "title": "",
+        "width": 340,
+        "height": 90,
+        "transparent": true,
+        "decorations": false,
+        "shadow": false,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "resizable": false,
+        "visible": false,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/off-icon/32x32.png",
+      "icons/off-icon/128x128.png",
+      "icons/off-icon/256x256.png",
+      "icons/off-icon/icon.ico"
+    ]
+  }
+}
